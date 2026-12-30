@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffe4ed">
+
+    <title>A Little Garden For You ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="petals-container" id="petals"></div>
+
+    <main class="container">
+
+        <!-- Welcome screen -->
+        <section class="screen active" id="welcome">
+
+            <div class="welcome-content">
+
+                <div class="big-flower">🌸</div>
+
+                <p class="small-text">A LITTLE SOMETHING FOR YOU</p>
+
+                <h1>A Little Garden<br>Just For You</h1>
+
+                <p class="description">
+                    I made something special.
+                    Take a little walk through my garden booomm...
+                </p>
+
+                <button class="main-button" onclick="showScreen('garden')">
+                    Enter My Garden ♡
+                </button>
+
+                <p class="bottom-note">Made with love, just for you lol it took me a lot of thinking and tokens.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Flower garden -->
+        <section class="screen" id="garden">
+
+            <p class="small-text">A GARDEN FULL OF LITTLE THOUGHTS</p>
+
+            <h1>Pick a Flower 🌷</h1>
+
+            <p class="description">
+                Each flower has a little message hidden inside.
+                Tap one and see.
+            </p>
+
+            <div class="flower-grid">
+
+                <button class="flower" onclick="showMessage(0)">
+                    🌸
+                    <span></span>
+                </button>
+
+                <button class="flower" onclick="showMessage(1)">
+                    🌹
+                    <span></span>
+                </button>
+
+                <button class="flower" onclick="showMessage(2)">
+                    🌷
+                    <span></span>
+                </button>
+
+                <button class="flower" onclick="showMessage(3)">
+                    🌺
+                    <span></span>
+                </button>
+
+                <button class="flower" onclick="showMessage(4)">
+                    🌻
+                    <span></span>
+                </button>
+
+                <button class="flower" onclick="showMessage(5)">
+                    🪻
+                    <span></span>
+                </button>
+
+                <button class="flower" onclick="showMessage(6)" aria-label="flower 7">
+                    🌼
+                    <span></span>
+                </button>
+
+                <button class="flower" onclick="showMessage(7)" aria-label="flower 8">
+                    💐
+                    <span></span>
+                </button>
+
+                <button class="flower" onclick="showMessage(8)" aria-label="flower 9">
+                    🌵
+                    <span></span>
+                </button>
+
+            </div>
+
+            <p class="counter" id="counter" aria-live="polite">Flowers picked: 0 / 9</p>
+
+            <div class="message-box" id="messageBox">
+                <span class="message-flower">💗</span>
+                <p id="messageText"></p>
+                <button class="close-button" onclick="closeMessage()">
+                    Close ♡
+                </button>
+            </div>
+
+            <p class="hint">There is a little surprise waiting ahead hehe...</p>
+
+            <button class="main-button" onclick="showScreen('letter')">
+                Continue to your letter 💌
+            </button>
+
+        </section>
+
+
+        <!-- Love letter -->
+        <section class="screen" id="letter">
+
+            <p class="small-text">SOMETHING FROM MY HEART</p>
+
+            <h1>A Letter For You</h1>
+
+            <p class="description">
+                I have something I want you to read.
+            </p>
+
+            <div class="envelope-area">
+
+                <div class="envelope" id="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-paper" id="letterPaper">
+
+                        <h2>Dear karishma, ❤️</h2>
+
+                        <p>
+                            I don't always know how to put my feelings
+                            into words, but I wanted to make something
+                            that reminds you how special you are to me. 
+                            maro motii i love you so muchh.
+                        </p>
+
+                        <p>
+                            Even ordinary days feel a little more
+                            beautiful when I get to share them with you.
+                            I appreciate the little things, the laughs,
+                            the conversations and all the memories
+                            we have made together. youuuuu are the best
+                        </p>
+
+                        <p>
+                            I hope you never forget how much you mean
+                            to me. I may not be perfect with words,
+                            
+                        </p>
+
+                        <p class="signature">
+                            With all my love,<br>
+                            Yours kushal❤️
+                        </p>
+
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-heart">♥</div>
+
+                </div>
+
+            </div>
+
+            <button class="main-button" id="openButton" onclick="openLetter()">
+                Open Your Letter 💌
+            </button>
+
+            <button class="main-button hidden" id="finalButton"
+                onclick="showScreen('final')">
+                One Last Surprise hahaha❤️
+            </button>
+
+            <p class="hint" id="letterHint">
+                Tap the button to open your letter.
+            </p>
+
+        </section>
+
+
+        <!-- Final surprise -->
+        <section class="screen" id="final">
+
+            <div class="big-flower">💗</div>
+
+            <p class="small-text">AND ONE LAST THING...</p>
+
+            <h1>You Make My World<br>More Beautiful and you give me like crazy buttrflys</h1>
+
+            <p class="description">
+                If I could give you one thing, it would be the ability
+                to see yourself through my eyes.
+                Then you would understand how special you are to me.
+            </p>
+
+            <div class="final-heart">❤️</div>
+
+            <h2>Thank you for being you.</h2>
+
+            <p class="bottom-note">
+                This little garden will always have a flower for you and i love you more than anything. 🌸
+            </p>
+
+            <div class="quiz">
+                <h2 id="question">Very serious question: do you love me?</h2>
+                <div class="answers">
+                    <button class="main-button" id="yes">YES 🥰</button>
+                    <button class="close-button" id="no">no 🙄</button>
+                </div>
+            </div>
+
+            <button class="main-button" onclick="showScreen('welcome')">
+                Experience it again ♡
+            </button>
+
+        </section>
+
+    </main>
+
+    <button class="bee" id="bee" aria-label="poke the bee">🐝<span id="beeTalk">poke me</span></button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
