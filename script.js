@@ -4,7 +4,7 @@ const flowerMessages = [
 
     "You make even my ordinary days feel special. 🌸",
 
-    "I hope you always find a reason to smile. ❤️",
+    "I hope you always find a reason to smile ofc (me). ❤️",
 
     "If happiness had a face, I think it would remind me of you. 🌷",
 
@@ -12,7 +12,7 @@ const flowerMessages = [
 
     "No matter how busy life gets, you will always be important to me. 🌻",
 
-    "I hope this little garden makes your day a little brighter. 🪻"
+    "I hope this little garden makes your day a little brighter . 🪻"
 
 ];
 
@@ -135,7 +135,7 @@ setInterval(createPetal, 500);
 flowerMessages.push(
     "Official notice: you are cuter than this flower. The flower is upset about it. 🌼",
     "A whole bouquet, because one flower was not enough drama for you. 💐",
-    "I'm a cactus. I can't hug you, so Kushal has to do it. 🌵"
+    "I'm a cactus. I can't hug you, so Kushal has to do it. he got something to poke with 🌵"
 );
 
 // little burst of hearts
